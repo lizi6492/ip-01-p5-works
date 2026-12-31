@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ip-01-p5-works · p5.js 作品集</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background: #f2efe9;
+        color: #1a1a1a;
+        font-family: Helvetica, Arial, "Microsoft YaHei", sans-serif;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 48px 24px;
+      }
+      header {
+        text-align: center;
+        margin-bottom: 36px;
+      }
+      header h1 {
+        font-size: 28px;
+        margin: 0 0 10px;
+      }
+      header p {
+        margin: 0;
+        color: #555;
+        font-size: 14px;
+      }
+      .cards {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 24px;
+        justify-content: center;
+      }
+      .card {
+        width: 300px;
+        background: #fff;
+        border: 1px solid #ddd6c9;
+        border-radius: 12px;
+        padding: 24px;
+        text-decoration: none;
+        color: inherit;
+        transition: transform 0.15s ease, box-shadow 0.15s ease;
+      }
+      .card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+      }
+      .card h2 {
+        font-size: 18px;
+        margin: 0 0 10px;
+      }
+      .card p {
+        font-size: 14px;
+        line-height: 1.6;
+        color: #555;
+        margin: 0 0 18px;
+      }
+      .card span {
+        font-size: 14px;
+        font-weight: bold;
+        color: #1746a2;
+      }
+      footer {
+        margin-top: 40px;
+        font-size: 12px;
+        color: #777;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>p5.js 包豪斯几何构成 · 作品集</h1>
+      <p>IP-01 作业：一件静态几何构成 + 一件交互动态作品</p>
+    </header>
+
+    <nav class="cards">
+      <a class="card" href="static.html">
+        <h2>作品一 · 静态几何构成</h2>
+        <p>只用形状、颜色、位置构图，noLoop() 单帧绘制，不写循环动画。</p>
+        <span>打开 static.html →</span>
+      </a>
+      <a class="card" href="dynamic.html">
+        <h2>作品二 · 交互动态</h2>
+        <p>draw() 持续运行：移动鼠标视差跟随，点击画布切换三套配色。</p>
+        <span>打开 dynamic.html →</span>
+      </a>
+    </nav>
+
+    <footer>作品说明见仓库根目录 README.md</footer>
+  </body>
+</html>

@@ -1,0 +1,15 @@
+/* 共享样式：去除默认边距，画布居中显示，避免滚动条错位 */
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #e9e6df;
+}
+
+canvas {
+  display: block;
+  margin: 0 auto;
+}
