@@ -18,6 +18,7 @@ IP-01 p5.js 课程作业：两件包豪斯风格几何构成作品，一件静�
 ├── dynamic.html      # 作品二入口（交互动态）
 ├── sketch-dynamic.js # 作品二代码
 ├── style.css         # 共享样式
+├── vendor/p5.js      # 内置 p5.js v2.4.0（离线可用）
 └── README.md
 ```
 
@@ -31,7 +32,7 @@ IP-01 p5.js 课程作业：两件包豪斯风格几何构成作品，一件静�
 
 ## 本地运行
 
-直接用浏览器打开 `index.html` 即可预览；作品页面通过 jsDelivr CDN 加载 p5.js，运行时需联网。
+直接用浏览器打开 `index.html` 即可预览；p5.js 已内置在 `vendor` 目录，不依赖外部 CDN，离线也能运行。
 
 ## GitHub Pages
 
