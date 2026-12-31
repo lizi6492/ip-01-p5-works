@@ -4,10 +4,14 @@ IP-01 p5.js 课程作业：两件包豪斯风格几何构成作品，一件静�
 
 ## 作品一览
 
-| 作品 | 页面 | 技术 | 创作说明 |
+> 下面「在线预览」为 GitHub Pages 渲染后的画面地址，点开即可看到成品；仓库里的 `.html`/`.js` 文件是源代码。
+
+| 作品 | 在线预览 | 技术 | 创作说明 |
 | --- | --- | --- | --- |
-| 包豪斯几何构成（静态版） | [static.html](static.html) | p5.js，`noLoop()` 单帧绘制 | 用矩形、圆形、三角形与文字排版构成画面；重复标签由 for 循环生成，不逐行手写 |
-| 包豪斯几何构成（交互动态版） | [dynamic.html](dynamic.html) | p5.js，`draw()` 循环 | 两种交互：移动鼠标产生分层视差跟随；点击画布在三套配色间切换 |
+| 包豪斯几何构成（静态版） | [static.html](https://lizi6492.github.io/ip-01-p5-works/static.html) | p5.js，`noLoop()` 单帧绘制 | 用矩形、圆形、三角形与文字排版构成画面；重复标签由 for 循环生成，不逐行手写 |
+| 包豪斯几何构成（交互动态版） | [dynamic.html](https://lizi6492.github.io/ip-01-p5-works/dynamic.html) | p5.js，`draw()` 循环 | 两种交互：移动鼠标产生分层视差跟随；点击画布在三套配色间切换 |
+
+索引导航页：https://lizi6492.github.io/ip-01-p5-works/
 
 ## 目录结构
 
@@ -18,7 +22,7 @@ IP-01 p5.js 课程作业：两件包豪斯风格几何构成作品，一件静�
 ├── dynamic.html      # 作品二入口（交互动态）
 ├── sketch-dynamic.js # 作品二代码
 ├── style.css         # 共享样式
-├── vendor/p5.js      # 内置 p5.js v2.4.0（离线可用）
+├── vendor/p5.min.js  # 内置 p5.js v2.4.0 压缩版（离线可用）
 └── README.md
 ```
 
